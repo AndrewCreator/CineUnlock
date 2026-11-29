@@ -10,6 +10,17 @@ Experimental firmware utility for the **Sony a7S III (ILCE-7SM3) running firmwar
 | [Classic LUT](https://github.com/AndrewCreator/CineUnlock/releases/download/v0.4.0-preview.2-glass-falsecolor.1/FalseColorSLog3.cube) · [Minimal LUT](https://github.com/AndrewCreator/CineUnlock/releases/download/v0.4.0-preview.2-glass-falsecolor.1/FalseColorMinimalSLog3.cube) | 33³ monitoring LUTs for S-Log3. |
 | [Release notes and checksums](https://github.com/AndrewCreator/CineUnlock/releases/tag/v0.4.0-preview.2-glass-falsecolor.1) | Testing scope, known limitations and SHA-256 digests. |
 
+## Camera display photos and video
+
+| Shutter Angle | De-Squeeze Display |
+| --- | --- |
+| ![Sony a7S III display showing 180° shutter angle at 23.98 fps](camera-shutter-angle-180.jpg) | ![De-Squeeze Display menu showing Off, 1.3× and 2.0×](camera-desqueeze-menu.jpg) |
+| 180° shown at 23.98 fps. | Off, 1.3× and 2.0× shown in the preview menu. |
+
+[Watch the 20-second camera display demo (Dropbox)](https://www.dropbox.com/scl/fi/40l2a2v2r1b7l6scymnx2/IMG_6001.MOV?rlkey=qmprz5fjudm5g65ftadgidx87&st=2gxfksah&dl=0). The clip shows the camera display during recording and the 180° readout afterward. These materials document the interface on one camera; they do not measure shutter timing in the recorded footage or validate the public build on hardware.
+
+
+
 ## Compatibility
 
 - **Mac** — Apple Silicon with **macOS 15 or later**. The application uses an ad hoc signature. macOS may block the first launch of a downloaded copy. A fresh installation on a separate Mac remains unverified.
